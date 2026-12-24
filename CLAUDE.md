@@ -256,8 +256,10 @@ developer asks for it; do not run `npm audit fix`, because it moves versions out
 A part that paints or announces wrong, refuses a legitimate shape, or lacks a prop a real screen
 needs is the design system's defect, not this app's. Do not patch around it here: no CSS aimed at
 its insides, no raw element in its place, no disabled rule, because a patch hides the defect from
-every other app that has it. Report it as a consumer report in the design-system repository,
-`livetools-dev/livetools-design-system`, at `docs/consumer-reports/<yyyy-mm-dd>-<app>.md`: what
-the screen needed, what the part did, what you expected, and the smallest code that shows it. If
-you cannot reach that repository, write the report out in full in your reply so a developer can
-file it, and tell the person in plain words what the screen cannot do until it is fixed.
+every other app that has it. Open a GitHub issue for it in
+`livetools-dev/livetools-design-system`, one for each thing, after searching the issues already
+there. `node_modules/@livetools/ui/dist/skill/reference.md` says what goes in one, under "Report
+a part that is wrong". In short: what the screen needed, what the part did, what you expected,
+and the smallest code that shows it. If you cannot create an issue there, put its finished title
+and text in your reply so a developer can open it, and tell the person in plain words what the
+screen cannot do until it is fixed.
